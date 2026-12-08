@@ -2,7 +2,7 @@
 
 ![20MTD_PickupRange](https://raw.githubusercontent.com/tpnx/20MTD_PickupRange/main/docs/banner.jpg)
 
-[GitHub releases](https://github.com/tpnx/20MTD_PickupRange/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
+**[Download on Nexus Mods](https://www.nexusmods.com/20minutestildawn/mods/111)** · [GitHub releases](https://github.com/tpnx/20MTD_PickupRange/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
 
 Larger pickup range for **20 Minutes Till Dawn**, as a [BepInEx](https://github.com/BepInEx/BepInEx) plugin.
 
@@ -28,7 +28,7 @@ You change the factor in `BepInEx\config\pickuprange.cfg`, which is created when
 ### With Vortex
 
 1. Manage the game with the [20 Minutes Till Dawn Vortex Extension](https://www.nexusmods.com/site/mods/2702). It installs BepInEx.
-2. Download `20MTD_PickupRange-<version>.zip` from the [latest release](https://github.com/tpnx/20MTD_PickupRange/releases/latest).
+2. Download the mod from [Nexus Mods](https://www.nexusmods.com/20minutestildawn/mods/111) or `20MTD_PickupRange-<version>.zip` from the [latest release](https://github.com/tpnx/20MTD_PickupRange/releases/latest).
 3. Install it in Vortex and deploy.
 
 ### Manual
